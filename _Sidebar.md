@@ -1,3 +1,8 @@
-1. [Home](https://github.com/DDMIM/ddmim_test/wiki)
+# My menu
+* [Home][home]
+* [Technical documentation][techdocs]
+* [User manual][usermanual]
 
-1.1.  [Home2](https://github.com/DDMIM/ddmim_test/wiki)
+[home]: https://github.com/myproject/wiki/Home
+[techdocs]: https://github.com/myproject/wiki/Technical-documentation
+[usermanual]: https://github.com/myproject/wiki/User-manual
