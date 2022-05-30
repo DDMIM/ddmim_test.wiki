@@ -1,6 +1,6 @@
 # Menu
-<!--- * [Home][home]
-* [Technical documentation][techdocs]
+* [Home][home]
+<!---* [Technical documentation][techdocs]
   * [Technical documentation][techdocs] -->
 * Telko-Protokolle
   * [2022-02-11 Telko DDMIM][meetingnote220211]
