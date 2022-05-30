@@ -13,6 +13,7 @@
 [meeting]: https://github.com/myproject/wiki/Home
 
 [meetingnote220211]: https://github.com/DDMIM/ddmim_test/wiki/2022-02-11-Telko-DDMIM
-[meetingnote220325]: https://github.com/myproject/wiki/Home
-[meetingnote220506]: https://github.com/myproject/wiki/Home
-[meetingnote220617]: https://github.com/myproject/wiki/Home
+[meetingnote220325]: https://github.com/DDMIM/ddmim_test/wiki/2022-03-25-Telko-DDMIM
+[meetingnote220506]: https://github.com/DDMIM/ddmim_test/wiki/2022-05-06-Telko-DDMIM
+[meetingnote220617]: https://github.com/DDMIM/ddmim_test/wiki/2022-06-17-Telko-DDMIM
+[meetingnote220729]: https://github.com/DDMIM/ddmim_test/wiki/2022-07-29-Telko-DDMIM
