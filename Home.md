@@ -1,4 +1,4 @@
-# Einführung DDMIM - Data Dictionary Minimal Information Modeltesten
+# DDMIM - Data Dictionary Minimal Information Modeltesten
 
 Medizinische Daten werden in unterschiedlichen Szenarien, in unterschiedlichem
 Umfang und in unterschiedlichen Formaten erhoben und verarbeitet. Um als
