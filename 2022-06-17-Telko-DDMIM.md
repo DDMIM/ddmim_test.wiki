@@ -1,8 +1,8 @@
 | Datum | 17.06.2022 |
 | :------------- | :------------- |
 | Uhrzeit | 11:00 - 12:00 Uhr |
-| Ort  | Zoom-Meeting: https://rwth.zoom.us/j/93845766485 <br> Meeting-ID: 938 4576 6485 |
-| Teilnehmer | Dennis Kadioglu, Raphael Majeed, Matthias Löbe, Abishaa Vengadeswaran, ... |
+| Ort  |  |
+| Teilnehmer | Dennis Kadioglu, Raphael Majeed, Matthias Löbe, Mark Stöhr, Abishaa Vengadeswaran, ... |
 | Moderation | Dennis Kadioglu |
 | Protokoll |  Abishaa Vengadeswaran |
 
